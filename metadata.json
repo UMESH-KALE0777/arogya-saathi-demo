@@ -1,0 +1,7 @@
+{
+  "name": "Arogya-Saathi",
+  "description": "A voice-powered digital health data collection system for ASHA workers in rural India, featuring low-literacy friendly UI and Gemini-powered voice transcription.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

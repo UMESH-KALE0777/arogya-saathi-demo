@@ -1,0 +1,3 @@
+- [x] Update MicButton.tsx to use SpeechRecognition API instead of MediaRecorder
+- [x] Remove or update transcribeAudio function in services/ai.ts
+- [x] Test voice command functionality
